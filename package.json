@@ -17,6 +17,6 @@
     "windows"
   ],
   "dependencies": {
-    "cross-spawn": "^7.0.1"
+    "cross-spawn": "^7.1.1"
   }
 }
